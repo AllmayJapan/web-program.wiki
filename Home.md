@@ -30,7 +30,7 @@ small blogは、Dockerを活用して構築されたブログアプリケーシ�
 ### 4. [API仕様書](https://github.com/AllmayJapan/web-program/wiki/API%E4%BB%95%E6%A7%98%E6%9B%B8)
 APIのエンドポイント、リクエスト・レスポンス形式、エラーハンドリングについての仕様を記載しています。
 
-### 5. [開発運用ガイド](#)
+### 5. [開発運用ガイド](https://github.com/AllmayJapan/web-program/wiki/%E9%96%8B%E7%99%BA%E9%81%8B%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89)
 開発環境のセットアップ手順や運用に関する情報、ブランチ戦略などを含むガイドラインです。
 
 ---
