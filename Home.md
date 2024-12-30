@@ -24,7 +24,7 @@ small blogは、Dockerを活用して構築されたブログアプリケーシ�
 ### 2. [システム設計書](https://github.com/AllmayJapan/web-program/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A8%AD%E8%A8%88%E6%9B%B8)
 システム全体の構成図やモジュール設計について詳しく記載しています。
 
-### 3. [データベース設計書](#)
+### 3. [データベース設計書](https://github.com/AllmayJapan/web-program/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E8%A8%AD%E8%A8%88%E6%9B%B8)
 データベースのテーブル構造やER図についての詳細を確認できます。
 
 ### 4. [API仕様書](#)
