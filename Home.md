@@ -21,7 +21,7 @@ small blogは、Dockerを活用して構築されたブログアプリケーシ�
 ### 1. [要件定義書](https://github.com/AllmayJapan/web-program/wiki/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9%E6%9B%B8)
 プロジェクトの目的、機能要件、非機能要件を定義したドキュメントです。
 
-### 2. [システム設計書](#)
+### 2. [システム設計書](https://github.com/AllmayJapan/web-program/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A8%AD%E8%A8%88%E6%9B%B8)
 システム全体の構成図やモジュール設計について詳しく記載しています。
 
 ### 3. [データベース設計書](#)
